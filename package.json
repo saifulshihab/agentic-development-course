@@ -26,5 +26,6 @@
     "type": "git",
     "url": "git+https://github.com/saifulshihab/agentic-development-course.git"
   },
-  "homepage": "https://github.com/saifulshihab/agentic-development-course#readme"
+  "homepage": "https://github.com/saifulshihab/agentic-development-course#readme",
+  "license": "MIT"
 }
