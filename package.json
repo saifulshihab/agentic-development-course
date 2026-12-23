@@ -1,0 +1,30 @@
+{
+  "name": "agentic-development-course",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Learn AI skills and agents, from first principles to evals, by building them",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "check": "node scripts/check.ts",
+    "typecheck": "tsc",
+    "test": "node scripts/check.ts --solution"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saifulshihab/agentic-development-course.git"
+  },
+  "homepage": "https://github.com/saifulshihab/agentic-development-course#readme"
+}
