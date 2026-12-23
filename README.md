@@ -1,4 +1,4 @@
-# Agentic development
+# Agentic Development Course
 
 A hands-on course in AI skills and agents, from your first skill to multi-agent
 systems you can measure. Each lesson has a short explanation, a working example,
